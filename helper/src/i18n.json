@@ -1,0 +1,39 @@
+{
+  "category": {
+    "zh": "MOS 风格化",
+    "en": "MOS Stylize"
+  },
+  "name": {
+    "zh": "mos_暗角",
+    "en": "mos_vignette"
+  },
+  "description": {
+    "zh": "复刻 S_Vignette 的风格化光学暗角：超椭圆圆度调节（圆角矩形到正圆/椭圆）、半径、羽化、宽高比、偏心位置、正常/正片叠底/柔光/真实线性曝光压暗（保护 HDR 色相饱和度）与反相聚光框。",
+    "en": "S_Vignette-inspired stylized optical vignette: superellipse roundness (rounded rectangle to ellipse/circle), radius, feather, aspect ratio, center offset, Normal/Multiply/Soft Light/true linear-light Exposure Darken (preserving HDR hue and saturation), and invert spotlight frame."
+  },
+  "groups": {
+    "形状": { "zh": "形状", "en": "Shape" },
+    "外观": { "zh": "外观", "en": "Appearance" },
+    "合成": { "zh": "合成", "en": "Composite" }
+  },
+  "params": {
+    "opacity": { "name": { "zh": "不透明度 %", "en": "Opacity %" } },
+    "radius": { "name": { "zh": "半径 %", "en": "Radius %" } },
+    "feather": { "name": { "zh": "羽化 %", "en": "Feather %" } },
+    "roundness": { "name": { "zh": "圆度 %", "en": "Roundness %" } },
+    "center": { "name": { "zh": "中心位置", "en": "Center" } },
+    "aspect_ratio": { "name": { "zh": "宽高比", "en": "Aspect Ratio" } },
+    "blend_mode": {
+      "name": { "zh": "混合模式", "en": "Blend Mode" },
+      "options": {
+        "zh": ["正常 (Normal)", "正片叠底 (Multiply)", "柔光 (Soft Light)", "曝光压暗 (Exposure Darken)"],
+        "en": ["Normal", "Multiply", "Soft Light", "Exposure Darken"]
+      }
+    },
+    "color": { "name": { "zh": "暗角颜色", "en": "Color" } },
+    "exposure_darken": { "name": { "zh": "曝光压暗 (EV)", "en": "Exposure Darken (EV)" } },
+    "invert": { "name": { "zh": "反相 (聚光框)", "en": "Invert (Spotlight)" } },
+    "preserve_alpha": { "name": { "zh": "保留透明通道", "en": "Preserve Alpha" } },
+    "mix": { "name": { "zh": "总体混合 %", "en": "Mix %" } }
+  }
+}
