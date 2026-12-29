@@ -12,9 +12,9 @@
     "en": "S_Vignette-inspired stylized optical vignette: superellipse roundness (rounded rectangle to ellipse/circle), radius, feather, aspect ratio, center offset, Normal/Multiply/Soft Light/true linear-light Exposure Darken (preserving HDR hue and saturation), and invert spotlight frame."
   },
   "groups": {
-    "形状": { "zh": "形状", "en": "Shape" },
+    "形态": { "zh": "形态", "en": "Shape" },
     "外观": { "zh": "外观", "en": "Appearance" },
-    "合成": { "zh": "合成", "en": "Composite" }
+    "输出": { "zh": "输出", "en": "Output" }
   },
   "params": {
     "opacity": { "name": { "zh": "不透明度 %", "en": "Opacity %" } },

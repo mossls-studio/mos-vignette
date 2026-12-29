@@ -39,17 +39,15 @@ pub fn manifest() -> Value {
         "author": "MOSSLS",
         "description": "复刻 S_Vignette 的风格化光学暗角：超椭圆圆度调节（圆角矩形到正圆/椭圆）、半径、羽化、宽高比、偏心位置、正常/正片叠底/柔光/真实线性曝光压暗（保护 HDR 色相饱和度）与反相聚光框。",
         "params": [
-            // Top-level main controls
-            {"id": "opacity", "name": "不透明度 %", "type": "slider", "default": 75.0, "min": 0.0, "max": 100.0, "decimals": 1},
-            {"id": "radius", "name": "半径 %", "type": "slider", "default": 75.0, "min": 0.0, "max": 200.0, "sliderMin": 0.0, "sliderMax": 150.0, "decimals": 1},
-            {"id": "feather", "name": "羽化 %", "type": "slider", "default": 45.0, "min": 1.0, "max": 100.0, "decimals": 1},
-            {"id": "roundness", "name": "圆度 %", "type": "slider", "default": 100.0, "min": 0.0, "max": 100.0, "decimals": 1},
+            // Shape (形态)
+            {"id": "opacity", "name": "不透明度 %", "type": "slider", "default": 75.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "形态"},
+            {"id": "radius", "name": "半径 %", "type": "slider", "default": 75.0, "min": 0.0, "max": 200.0, "sliderMin": 0.0, "sliderMax": 150.0, "decimals": 1, "group": "形态"},
+            {"id": "feather", "name": "羽化 %", "type": "slider", "default": 45.0, "min": 1.0, "max": 100.0, "decimals": 1, "group": "形态"},
+            {"id": "roundness", "name": "圆度 %", "type": "slider", "default": 100.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "形态"},
+            {"id": "center", "name": "中心位置", "type": "point", "default": [0.5, 0.5], "group": "形态"},
+            {"id": "aspect_ratio", "name": "宽高比", "type": "slider", "default": 1.0, "min": 0.2, "max": 5.0, "sliderMin": 0.25, "sliderMax": 4.0, "decimals": 2, "group": "形态"},
 
-            // Shape
-            {"id": "center", "name": "中心位置", "type": "point", "default": [0.5, 0.5], "group": "形状"},
-            {"id": "aspect_ratio", "name": "宽高比", "type": "slider", "default": 1.0, "min": 0.2, "max": 5.0, "sliderMin": 0.25, "sliderMax": 4.0, "decimals": 2, "group": "形状"},
-
-            // Appearance
+            // Appearance (外观)
             {
                 "id": "blend_mode",
                 "name": "混合模式",
@@ -62,9 +60,9 @@ pub fn manifest() -> Value {
             {"id": "exposure_darken", "name": "曝光压暗 (EV)", "type": "slider", "default": -2.0, "min": -6.0, "max": 2.0, "sliderMin": -5.0, "sliderMax": 1.0, "decimals": 2, "group": "外观"},
             {"id": "invert", "name": "反相 (聚光框)", "type": "checkbox", "default": false, "group": "外观"},
 
-            // Composite
-            {"id": "preserve_alpha", "name": "保留透明通道", "type": "checkbox", "default": true, "group": "合成"},
-            {"id": "mix", "name": "总体混合 %", "type": "slider", "default": 100.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "合成"}
+            // Output (输出)
+            {"id": "preserve_alpha", "name": "保留透明通道", "type": "checkbox", "default": true, "group": "输出"},
+            {"id": "mix", "name": "总体混合 %", "type": "slider", "default": 100.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "输出"}
         ]
     })
 }
